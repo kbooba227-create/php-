@@ -1,0 +1,1 @@
+curl -X POST http://localhost/receive.php -H "Content-Type: application/json" -d '{"temperature":22.5,"humidite":65,"pression":1013,"luminosite":450}'
